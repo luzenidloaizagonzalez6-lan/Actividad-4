@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'roboto', sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 0;
+    background: url(imagenes/fondo3.jpg) no-repeat center center / cover;
+}
+.contenedor{
+    width: 600px;
+    min-height: 500px;
+    background: url(imagenes/fondo2.jpg);
+    padding: 40px;
+    border: 5px solid fuchsia;
+    border-radius: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    font-size: 50px;
+    font-weight: bold;
+    color: fuchsia;
+    -webkit-text-stroke: 2px;
+    -webkit-text-stroke-color: white;
+    font-family: cursive;
+
+}
+input{
+    width: 80%;
+    height: 50px;
+    font-size: 25px;
+    margin: 20px;
+    padding: 10px;
+    border:  4px solid fuchsia;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.555);
+}
+button{
+    width: 150px;
+    height: 60px;
+    padding: 5px;
+    color: white;
+    background-color: fuchsia;
+    font-size: 22px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    user-select: none;
+}
+
+#lista-de-tareas{
+    width: 80%;
+    margin-top: 20px;
+}
+.tarea{
+    width: 100%;
+    min-height: 70px;
+    font-size: 25px;
+    padding: 10px;
+    margin-top: 10px;
+    color: white;
+    background-color: rgb(163, 23, 163);
+    border: 2px solid black;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+}
+.tarea.completada{
+    text-decoration:  line-through;
+    background-color:  white;
+    border: none;
+    color: fuchsia;
+}
+.tarea p{
+    max-width: 350px;
+}
+i{
+    margin: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+.icono-completar{
+    color: black;
+}
+.icono-eliminar{
+    color: black;
+}
+.icono-completar:hover
+.icono-eliminar:hover{
+    background-color: gray;
+}
